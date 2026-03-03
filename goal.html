@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Goal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h2>Enter Your Goal</h2>
+
+        <input type="text" id="goalInput" placeholder="Enter your goal">
+
+        <select id="goalType">
+            <option value="exam">Exam</option>
+            <option value="fitness">Fitness</option>
+            <option value="business">Business</option>
+            <option value="skincare">Skincare</option>
+            <option value="haircare">Haircare</option>
+        </select>
+
+        <button onclick="saveGoal()">Generate Roadmap</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
